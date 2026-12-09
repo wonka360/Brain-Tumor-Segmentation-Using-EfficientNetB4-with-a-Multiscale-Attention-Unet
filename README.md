@@ -16,5 +16,9 @@ To meet these challenges, an advanced deep learning framework has been implement
 <p align="center"><em>Classification Model</em></p>
 
 # Sample Results
+<img width="653" height="225" alt="image" src="https://github.com/user-attachments/assets/45d64fc5-0d1e-44d5-bd18-e4f48729da6f" />
+<img width="673" height="233" alt="image" src="https://github.com/user-attachments/assets/059ae218-a99e-4d12-9c0c-8b05a11cf635" />
+
+
 
 
