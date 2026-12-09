@@ -23,12 +23,11 @@ To meet these challenges, an advanced deep learning framework has been implement
 
 | Metric | Score |
 | :--- | :---: |
-| Loss | 0.2002 |
 | Accuracy | 0.9951 |
 | Dice Metric | 0.8307 |
 | IOU Metric | 0.7223 |
 | Precision Metric | 0.8712 |
 | Recall Metric | 0.8069 |
-
+<p align="left"><em>Average Evaluation Scores on entire Test set for segmentation model </em></p>
 
 
