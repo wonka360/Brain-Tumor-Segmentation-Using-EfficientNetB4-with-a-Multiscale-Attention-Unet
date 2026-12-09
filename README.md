@@ -7,4 +7,4 @@ To meet these challenges, an advanced deep learning framework has been implement
 
 # Deep Learning Segmentation Model
 <img width="975" height="1012" alt="image" src="https://github.com/user-attachments/assets/a16b7c3e-7775-4a9d-86dc-d6bb2e70a724" />
-<em>Multiscale Attention U-Net with EfficientNet B4 as encoder Architecture</em>
+&emsp;&emsp;<em>Multiscale Attention U-Net with EfficientNet B4 as encoder Architecture</em>&emsp;&emsp;
