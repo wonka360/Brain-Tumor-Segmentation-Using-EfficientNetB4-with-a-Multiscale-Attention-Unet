@@ -30,4 +30,4 @@ To meet these challenges, an advanced deep learning framework has been implement
 | Recall Metric | 0.8069 |
 <p align="left"><em>Average Evaluation Scores on entire Test set for segmentation model </em></p>
 <img width="841" height="610" alt="image" src="https://github.com/user-attachments/assets/ece03a4a-1fc3-4cc8-a6cd-391cf13fa7fc" />
-<p align="left"><em>Confusion Matrix </em></p>
+<p align="center"><em>Confusion Matrix </em></p>
