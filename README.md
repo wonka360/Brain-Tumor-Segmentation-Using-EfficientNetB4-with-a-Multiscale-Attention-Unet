@@ -21,7 +21,14 @@ To meet these challenges, an advanced deep learning framework has been implement
 <img width="672" height="232" alt="image" src="https://github.com/user-attachments/assets/776c8550-7622-4a66-97c2-5634b7b1778a" />
 <img width="669" height="231" alt="image" src="https://github.com/user-attachments/assets/8f4e73fc-c9ce-4e66-be7b-8476ea6fd6f0" />
 
-
+| Metric | Score |
+| :--- | :---: |
+| Loss | 0.2002 |
+| Accuracy | 0.9951 |
+| Dice Metric | 0.8307 |
+| IOU Metric | 0.7223 |
+| Precision Metric | 0.8712 |
+| Recall Metric | 0.8069 |
 
 
 
