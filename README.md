@@ -4,3 +4,7 @@ Brain tumors presents a pressing issue for public health. Tumors develop as a re
 To meet these challenges, an advanced deep learning framework has been implemented. Brain Tumor segmentation is performed using a Multi-Scale Attention U-Net with EfficientNetB4 as an encoder. This architecture utilizes compound scaling for feature extraction from three different scales (low, medium, high), and a multi-scale attention module which helps to accurately delineate complex boundaries of the tumor. The following stage involves classifying the tumor subtype with a Convolutional Neural Network (CNN) classification model into one of 3 tumor subclasses glioma, meningioma, and pituitary gland tumors. The CNN will automatically extract features and classifies three types of brain tumors. This combination of accurately defined borders combined with high accuracy due to the combination of segmentation and classification provides a comprehensive and effective means to automate brain tumor analysis.
 # Brain Tumor Segmentation and Classification System Pipeline
 <img width="975" height="804" alt="image" src="https://github.com/user-attachments/assets/78592a2a-8280-491e-9ac9-4ca1ffc484d2" />
+
+# Deep Learning Segmentation Model
+<img width="975" height="1012" alt="image" src="https://github.com/user-attachments/assets/a16b7c3e-7775-4a9d-86dc-d6bb2e70a724" />
+*Multiscale Attention U-Net with EfficientNet B4 as encoder Architecture*
